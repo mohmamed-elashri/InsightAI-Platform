@@ -11,6 +11,14 @@
 
 ---
 
+## Live Demo
+
+![InsightAI Bilingual Dashboard Demo](assets/insightai-demo.gif)
+
+🎥 **[Watch / Download Full 720p HD Demo Video (MP4)](assets/insightai-demo.mp4)** — demonstrates Arabic RTL mixed-sentiment analysis with span-level evidence, 6-review batch comparison across 4 pipelines, interactive aspect-bar filtering, and live English LTR switching.
+
+---
+
 ## Key Capabilities
 
 - **Mixed-Sentiment & Negation Handling:** Separates contrasting clauses (e.g., *"الأكل كان تحفة بس الخدمة بطيئة جدا"* → `food: positive`, `service: negative`) and resolves Egyptian/MSA negation windows (`مش`, `مو`, `غير`, `مفيش`).
