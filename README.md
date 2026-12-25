@@ -1,5 +1,6 @@
 # InsightAI Platform — Arabic Aspect-Based Sentiment Analysis (ABSA)
 
+[![CI](https://github.com/mohmamed-elashri/InsightAI-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/mohmamed-elashri/InsightAI-Platform/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.11-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -35,7 +36,7 @@
 ## System Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Arabic Review Text / CSV / XLSX"] --> B["cleaning.py<br/>Arabic Normalization, Elongation & Emoji Tokens"]
     B --> C{"Checkpoint Available?"}
     C -- "Full Mode (.pt loaded)" --> D["MARBERT / CAMeLBERT-Mix<br/>Joint Aspect + 9 Sentiment Heads"]
