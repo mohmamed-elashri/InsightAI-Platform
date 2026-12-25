@@ -184,6 +184,11 @@ InsightAI-Platform/
 - **No model weights or private caches:** `.pt` checkpoints, `.npz` learned n-gram arrays, and local virtual environments are git-ignored.
 - **Configurable training data path:** Training scripts read `INSIGHTAI_DATA_DIR` (default: `data/`) instead of hardcoded machine paths.
 
+## Contributors
+
+- **Mohamed Elashri** ([@mohmamed-elashri](https://github.com/mohmamed-elashri)) — Architecture, hybrid/Lab/CUDA modeling pipelines, FastAPI serving & bilingual dashboard
+- **Mohamed Awad Moneer Awad** ([@MohamedAwadMoneer](https://github.com/MohamedAwadMoneer)) — Initial version & early prototyping
+
 ## License
 
 Released under the [MIT License](LICENSE).
