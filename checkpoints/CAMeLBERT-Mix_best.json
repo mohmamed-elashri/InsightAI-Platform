@@ -1,0 +1,7 @@
+{
+  "model_name": "CAMeLBERT-Mix",
+  "hf_path": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "best_joint_micro_f1_at_0.50": 0.5832628909551987,
+  "best_threshold": 0.5999999999999999,
+  "best_joint_micro_f1_at_best_threshold": 0.620979020979021
+}

@@ -1,0 +1,15 @@
+{
+  "epoch": 3,
+  "weight": 0.5,
+  "threshold": 0.5,
+  "gap": 0.5,
+  "dev": {
+    "n": 310,
+    "exact": 171,
+    "aspects_exact": 187,
+    "precision": 0.798,
+    "recall": 0.720216606498195,
+    "f1": 0.7571157495256167,
+    "extra": 70
+  }
+}

@@ -1,0 +1,33 @@
+# Python & Virtual Environments
+.venv/
+venv/
+.gpu/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Model Weights, Learned N-Gram Caches & Large Artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.npz
+*.npy
+lab/
+MARBERT/
+bert-base-arabic-camelbert-mix/
+
+# Private Data & Local Exports
+data/
+*.xlsx
+*.xls
+fresh_predictions.csv
+*.log
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db

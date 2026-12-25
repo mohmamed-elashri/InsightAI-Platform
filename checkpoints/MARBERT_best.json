@@ -1,0 +1,7 @@
+{
+  "model_name": "MARBERT",
+  "hf_path": "UBC-NLP/MARBERT",
+  "best_joint_micro_f1_at_0.50": 0.6246140273489192,
+  "best_threshold": 0.5999999999999999,
+  "best_joint_micro_f1_at_best_threshold": 0.6602870813397129
+}

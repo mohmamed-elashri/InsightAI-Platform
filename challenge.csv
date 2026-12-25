@@ -1,0 +1,43 @@
+﻿review_text,star_rating,expected,category
+طعم البيتزا حلو إنما تعامل الجرسون وحش,3,"{""food"": ""positive"", ""service"": ""negative""}",mixed
+السعر غالي والدليفري وصل بدري,3,"{""price"": ""negative"", ""delivery"": ""positive""}",mixed
+نظافة المكان ممتازة بس القعدة مزعجة,3,"{""cleanliness"": ""positive"", ""ambiance"": ""negative""}",mixed
+المعاملة لطيفة، الشاورما بايتة,3,"{""service"": ""positive"", ""food"": ""negative""}",mixed
+التطبيق بيعلق لكن المندوب محترم,3,"{""app_experience"": ""negative"", ""delivery"": ""positive""}",mixed
+السندوتش مش لذيذ، السعر على قد الإيد,3,"{""food"": ""negative"", ""price"": ""positive""}",mixed
+الأسعار مناسبة والخدمة بطيئة أوي,3,"{""service"": ""negative"", ""price"": ""positive""}",mixed
+الجو دوشة بس الكفتة طعمها جميل,3,"{""ambiance"": ""negative"", ""food"": ""positive""}",mixed
+الدليفري وصل بعد ساعتين بس البرجر ممتاز,3,"{""delivery"": ""negative"", ""food"": ""positive""}",mixed
+سعر الوجبة مبالغ فيه، الجرسون محترم، الأكل لذيذ,3,"{""price"": ""negative"", ""service"": ""positive"", ""food"": ""positive""}",mixed
+الأبلكيشن سهل، الشحن اتأخر يومين,3,"{""app_experience"": ""positive"", ""delivery"": ""negative""}",mixed
+الحمام مش نضيف بس المكرونة حلوة,3,"{""cleanliness"": ""negative"", ""food"": ""positive""}",mixed
+الخدمة مش كويسة خالص النهارده,3,"{""service"": ""negative""}",negation
+الطعم مش مظبوط زي زمان,3,"{""food"": ""negative""}",negation
+سعر الساندوتش مش معقول بالمرة,3,"{""price"": ""negative""}",negation
+التوصيل مش سريع زي الإعلان,3,"{""delivery"": ""negative""}",negation
+المكان مش نضيف نهائي,3,"{""cleanliness"": ""negative""}",negation
+القعدة مش مريحة لحد كبير في السن,3,"{""ambiance"": ""negative""}",negation
+البرنامج مش سهل في الاستخدام,3,"{""app_experience"": ""negative""}",negation
+الموظفين مش وحشين بالعكس متعاونين,3,"{""service"": ""positive""}",negation
+السعر مش غالي خالص بالنسبة للحجم,3,"{""price"": ""positive""}",negation
+الأكل مش بس جميل ده فوق الممتاز,3,"{""food"": ""positive""}",negation
+يا سلام على سرعة التوصيل، ساعتين عشان شارع واحد 🙃,3,"{""delivery"": ""negative""}",sarcasm
+برافو على الأسعار، محتاج قرض عشان أطلب قهوة,3,"{""price"": ""negative""}",sarcasm
+الخدمة صاروخ، نص ساعة عشان يجيبوا المنيو 😂,3,"{""service"": ""negative""}",sarcasm
+يا سلام عالتطبيق، كل ضغطة بيقفل لوحده,3,"{""app_experience"": ""negative""}",sarcasm
+ما شاء الله على النظافة، التراب مالي الترابيزات 🙃,3,"{""cleanliness"": ""negative""}",sarcasm
+أحلى فراخ محروقة كلتها في حياتي 😂,3,"{""food"": ""negative""}",sarcasm
+الحواوشي عندهم يتاكل من غير ما تحس,3,"{""food"": ""positive""}",dialect
+الدليفري سابني مستني لحد ما زهقت,3,"{""delivery"": ""negative""}",dialect
+كل ما أفتح الأبليكيشن يرميّني بره,3,"{""app_experience"": ""negative""}",dialect
+الأسعار مولعة أوي اليومين دول,3,"{""price"": ""negative""}",dialect
+الناس هناك شالونا من على الأرض شيل,3,"{""service"": ""positive""}",dialect
+المكان بيلمع من النضافة,3,"{""cleanliness"": ""positive""}",dialect
+القعدة عالنيل ترد الروح,3,"{""ambiance"": ""positive""}",dialect
+الشاورما كانت ناشفة زي الخشب,3,"{""food"": ""negative""}",dialect
+هو التوصيل متاح لمدينة بدر؟,3,"{""delivery"": ""neutral""}",neutral
+بكام الوجبة العائلية دلوقتي؟,3,"{""price"": ""neutral""}",neutral
+هل التطبيق متوفر على الآيفون؟,3,"{""app_experience"": ""neutral""}",neutral
+ممكن رقم خدمة العملاء لو سمحتم؟,3,"{""service"": ""neutral""}",neutral
+عندكم بيتزا بالخضار في المنيو؟,3,"{""food"": ""neutral""}",neutral
+فيه قعدة في الهوا ولا كله جوه؟,3,"{""ambiance"": ""neutral""}",neutral

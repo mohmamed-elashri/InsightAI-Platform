@@ -1,0 +1,102 @@
+[
+  {
+    "weight": 0.5,
+    "threshold": 0.5,
+    "gap": 0.5,
+    "dev": {
+      "n": 310,
+      "exact": 162,
+      "aspects_exact": 185,
+      "precision": 0.7658730158730159,
+      "recall": 0.6967509025270758,
+      "f1": 0.7296786389413988,
+      "extra": 77
+    },
+    "selection_score": 0.6261296420513446,
+    "epoch": 1,
+    "train_loss": 0.8906123638153076,
+    "seconds": 13.7,
+    "peak_MiB": 3540,
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  },
+  {
+    "weight": 0.5,
+    "threshold": 0.4,
+    "gap": 0.5,
+    "dev": {
+      "n": 310,
+      "exact": 167,
+      "aspects_exact": 190,
+      "precision": 0.7459165154264973,
+      "recall": 0.7418772563176895,
+      "f1": 0.7438914027149321,
+      "extra": 94
+    },
+    "selection_score": 0.6413005400671434,
+    "epoch": 2,
+    "train_loss": 0.6261841058731079,
+    "seconds": 33.9,
+    "peak_MiB": 3540,
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  },
+  {
+    "weight": 0.5,
+    "threshold": 0.4,
+    "gap": 0.5,
+    "dev": {
+      "n": 310,
+      "exact": 170,
+      "aspects_exact": 191,
+      "precision": 0.7607476635514019,
+      "recall": 0.7346570397111913,
+      "f1": 0.7474747474747475,
+      "extra": 85
+    },
+    "selection_score": 0.6479309221244705,
+    "epoch": 3,
+    "train_loss": 0.5056520700454712,
+    "seconds": 55.4,
+    "peak_MiB": 3540,
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  },
+  {
+    "weight": 0.5,
+    "threshold": 0.4,
+    "gap": 0.5,
+    "dev": {
+      "n": 310,
+      "exact": 172,
+      "aspects_exact": 191,
+      "precision": 0.7652495378927912,
+      "recall": 0.7472924187725631,
+      "f1": 0.7561643835616438,
+      "extra": 85
+    },
+    "selection_score": 0.6555015466195315,
+    "epoch": 4,
+    "train_loss": 0.44519105553627014,
+    "seconds": 75.2,
+    "peak_MiB": 3540,
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  },
+  {
+    "weight": 0.5,
+    "threshold": 0.4,
+    "gap": 0.5,
+    "dev": {
+      "n": 310,
+      "exact": 175,
+      "aspects_exact": 193,
+      "precision": 0.7757009345794392,
+      "recall": 0.7490974729241877,
+      "f1": 0.7621671258034894,
+      "extra": 82
+    },
+    "selection_score": 0.6633416274178738,
+    "epoch": 5,
+    "train_loss": 0.40672925114631653,
+    "seconds": 98.2,
+    "peak_MiB": 3540,
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  }
+]

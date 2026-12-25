@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+.gpu
+__pycache__
+lab
+data
+tests
+*.log
+*.xlsx
+*.pt
+*.npz

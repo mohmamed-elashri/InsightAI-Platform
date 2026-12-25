@@ -1,0 +1,19 @@
+﻿model,aspect,true_mentions,missed_aspect,extra_aspect,wrong_sentiment,correct_pair,pair_F1
+InsightAI Lab,food,36,5,2,6,25,0.7246
+InsightAI Lab,service,80,6,12,3,71,0.8554
+InsightAI Lab,price,26,4,1,2,20,0.8163
+InsightAI Lab,cleanliness,10,3,4,0,7,0.6667
+InsightAI Lab,delivery,10,2,0,0,8,0.8889
+InsightAI Lab,ambiance,29,8,4,4,17,0.6296
+InsightAI Lab,app_experience,37,2,3,3,32,0.8533
+InsightAI Lab,general,21,8,2,0,13,0.7222
+InsightAI Lab,none,2,2,0,0,0,0.0
+InsightAI Pro,food,36,5,3,7,24,0.6857
+InsightAI Pro,service,80,6,14,3,71,0.8452
+InsightAI Pro,price,26,5,1,2,19,0.7917
+InsightAI Pro,cleanliness,10,3,5,0,7,0.6364
+InsightAI Pro,delivery,10,2,0,0,8,0.8889
+InsightAI Pro,ambiance,29,9,4,3,17,0.6415
+InsightAI Pro,app_experience,37,5,5,3,29,0.7838
+InsightAI Pro,general,21,9,2,0,12,0.6857
+InsightAI Pro,none,2,2,1,0,0,0.0

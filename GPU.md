@@ -1,0 +1,11 @@
+# InsightAI CUDA experiment
+
+Run start-gpu-wsl.cmd on this machine from the project directory. Visit http://127.0.0.1:8770/gpu for live comparison. The saved checkpoint is lab/cuda/best.pt. The Windows PyTorch build could not load its CUDA DLL under Smart App Control. Training and serving use native Linux PyTorch in Ubuntu WSL2. No Windows security settings were changed.
+
+The model trained all 12 MARBERT blocks and classification heads for five epochs with BF16 autocast, AdamW, batches of 12 and gradient accumulation over two batches. It started from the original MARBERT checkpoint with 1,865 cleaned training rows and 218 synthetic examples. This differs from the earlier Lab procedure in more than hardware. The improvement cannot be attributed to GPU hardware alone.
+
+Epoch 5 was selected on 310 development rows using joint Micro-F1 and exact match. Scores use a 50% character n-gram topic prior, threshold 0.4 and margin 0.5. On 155 internal comparison rows, exact match was 97/155 versus 95/155 for Lab. The comparison corpus was used in earlier model development. The synthetic sets of 40 and 42 are not independent real-world tests. Precision decreased slightly and extra aspects rose from 28 to 34. See lab/cuda/metrics.json and history.json for complete measurements.
+
+For use in another Linux environment, create a Python 3.11 venv and install `requirements-cuda.txt`. A CUDA-capable PyTorch installation is required. Run `python gpu_predict.py` from the project directory for benchmarking after setting `INSIGHTAI_DATA_DIR` to your dataset folder. For live comparison, restore `MARBERT_best.pt` and `CAMeLBERT-Mix_best.pt` under `checkpoints/`, then run `python -m uvicorn gpu_server:app --host 127.0.0.1 --port 8770`. The GPU model alone can run via `gpu_predict.predict_gpu` with the fine-tuned weights, tokenizer, and n-gram files.
+
+Training requires the original private dataset (`INSIGHTAI_DATA_DIR`, default `data/`). Run `python train_cuda.py` in a separate copy to avoid overwriting the saved run. This repository excludes the original private dataset, base checkpoints, virtual environments, and download caches. Keep weights and n-gram artifacts private until distribution permissions are checked.

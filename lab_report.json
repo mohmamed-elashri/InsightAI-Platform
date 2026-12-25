@@ -1,0 +1,62 @@
+{
+  "internal": {
+    "InsightAI Lab": {
+      "n": 155,
+      "exact": 95,
+      "aspect_exact": 109,
+      "precision": 0.8075313807531381,
+      "recall": 0.7689243027888446,
+      "f1": 0.7877551020408163,
+      "extra": 28
+    },
+    "InsightAI Pro": {
+      "n": 155,
+      "exact": 85,
+      "aspect_exact": 100,
+      "precision": 0.7791666666666667,
+      "recall": 0.7450199203187251,
+      "f1": 0.7617107942973523,
+      "extra": 35
+    }
+  },
+  "fresh": {
+    "InsightAI Lab": {
+      "n": 40,
+      "exact": 18,
+      "aspect_exact": 28,
+      "precision": 0.5882352941176471,
+      "recall": 0.5555555555555556,
+      "f1": 0.5714285714285714,
+      "extra": 8
+    },
+    "InsightAI Pro": {
+      "n": 40,
+      "exact": 11,
+      "aspect_exact": 27,
+      "precision": 0.47058823529411764,
+      "recall": 0.4444444444444444,
+      "f1": 0.45714285714285713,
+      "extra": 8
+    }
+  },
+  "challenge": {
+    "InsightAI Lab": {
+      "n": 42,
+      "exact": 16,
+      "aspect_exact": 30,
+      "precision": 0.5370370370370371,
+      "recall": 0.5272727272727272,
+      "f1": 0.5321100917431193,
+      "extra": 6
+    },
+    "InsightAI Pro": {
+      "n": 42,
+      "exact": 16,
+      "aspect_exact": 28,
+      "precision": 0.5333333333333333,
+      "recall": 0.5818181818181818,
+      "f1": 0.5565217391304348,
+      "extra": 11
+    }
+  }
+}

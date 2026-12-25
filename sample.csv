@@ -1,0 +1,7 @@
+﻿review_text,star_rating,expected
+الأكل كان تحفة بس الخدمة بطيئة جدا,3,"{""food"":""positive"",""service"":""negative""}"
+المطعم نضيف جدا,5,"{""cleanliness"":""positive""}"
+الأسعار غالية أوي,2,"{""price"":""negative""}"
+التوصيل اتأخر ساعتين,1,"{""delivery"":""negative""}"
+الخدمة ممتازة والناس محترمة,5,"{""service"":""positive""}"
+البيتزا طعمها وحش,1,"{""food"":""negative""}"

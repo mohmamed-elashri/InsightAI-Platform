@@ -1,0 +1,41 @@
+﻿review_text,star_rating,expected,category
+طلبنا فتة شاورما وطعمها عجبنا كلنا,3,"{""food"": ""positive""}",new
+الموظف كل ما أسأله يرد عليا بطريقة رخمة,3,"{""service"": ""negative""}",new
+طلبت الساعة ستة والأوردر ماوصلش غير تسعة ونص,3,"{""delivery"": ""negative""}",new
+آخر تحديث خلاني أخلص الحجز في ثواني من غير تهنيج,3,"{""app_experience"": ""positive""}",new
+مش منطقي أدفع المبلغ ده في طبق بالحجم ده,3,"{""price"": ""negative""}",new
+الكوبايات والأطباق مغسولة كويس ومفيش بقعة واحدة,3,"{""cleanliness"": ""positive""}",new
+صوت الأغاني عالي لدرجة مش سامع اللي جنبي,3,"{""ambiance"": ""negative""}",new
+بجد من أحسن التجارب اللي جربتها السنة دي,3,"{""general"": ""positive""}",new
+البطاطس كانت شاربة زيت وطعمها يقفل النفس,3,"{""food"": ""negative""}",new
+البنت اللي في الكاشير ساعدتنا بمنتهى الذوق,3,"{""service"": ""positive""}",new
+وصلوني قبل الوقت المكتوب بربع ساعة,3,"{""delivery"": ""positive""}",new
+الكود بيوصلني بس كل ما أدخله يرجعني لأول شاشة,3,"{""app_experience"": ""negative""}",new
+بالنسبة للكمية السعر لقطة بصراحة,3,"{""price"": ""positive""}",new
+على الترابيزة بواقي أكل من الزبون اللي قبلنا,3,"{""cleanliness"": ""negative""}",new
+الإضاءة هادية والديكور مبهج والقعدة تفتح النفس,3,"{""ambiance"": ""positive""}",new
+تجربة محبطة ومش ناوي أكررها تاني,3,"{""general"": ""negative""}",new
+عجبتني الفراخ المشوية إنما تمنها عالي أوي,3,"{""food"": ""positive"", ""price"": ""negative""}",new
+القعدة هناك رايقة بس مفيش حد بيرد لما تنادي,3,"{""service"": ""negative"", ""ambiance"": ""positive""}",new
+السعر عجبني والشحن اتأخر تلات أيام,3,"{""price"": ""positive"", ""delivery"": ""negative""}",new
+الجرسون ذوق جدا بس الأرض تحت الكراسي مليانة فتافيت,3,"{""cleanliness"": ""negative"", ""service"": ""positive""}",new
+التطبيق شغال زي الفل، المندوب وصل متأخر ساعة,3,"{""app_experience"": ""positive"", ""delivery"": ""negative""}",new
+الأوردر وصل بسرعة لكن العيش كان ناشف,3,"{""delivery"": ""positive"", ""food"": ""negative""}",new
+الستاف متعاون بس الشوربة مالحة بشكل مش طبيعي,3,"{""food"": ""negative"", ""service"": ""positive""}",new
+المكان نضيف إنما الموسيقى مزعجة جدا,3,"{""cleanliness"": ""positive"", ""ambiance"": ""negative""}",new
+التعامل ممتاز والأسعار بقت فوق طاقتنا,3,"{""price"": ""negative"", ""service"": ""positive""}",new
+الأكل عجبني بس الطلب اتأخر والموظف قفل في وشي,3,"{""food"": ""positive"", ""service"": ""negative"", ""delivery"": ""negative""}",new
+الديكور جميل لكن الأكل غالي ومش مستوي,3,"{""food"": ""negative"", ""price"": ""negative"", ""ambiance"": ""positive""}",new
+السواق وصل بدري رغم إن البرنامج كان بيفصل طول الوقت,3,"{""app_experience"": ""negative"", ""delivery"": ""positive""}",new
+الكريب مش حلو زي ما الناس بتقول,3,"{""food"": ""negative""}",new
+بصراحة التعامل ماكانش لطيف معانا,3,"{""service"": ""negative""}",new
+الوجبة مش غالية بالعكس سعرها كويس,3,"{""price"": ""positive""}",new
+التوصيل ماجاش في المعاد المتفق عليه,3,"{""delivery"": ""negative""}",new
+البرنامج مش راضي يفتح من يومين,3,"{""app_experience"": ""negative""}",new
+الحمام ماكانش نضيف لما دخلنا,3,"{""cleanliness"": ""negative""}",new
+هل بتوصلوا للعبور بعد نص الليل؟,3,"{""delivery"": ""neutral""}",new
+عايز أعرف سعر وجبة الأطفال من فضلكم,3,"{""price"": ""neutral""}",new
+أنزل التطبيق منين على أندرويد؟,3,"{""app_experience"": ""neutral""}",new
+هل عندكم أطباق نباتية في فرع المعادي؟,3,"{""food"": ""neutral""}",new
+إزاي أتواصل مع خدمة العملاء من بره مصر؟,3,"{""service"": ""neutral""}",new
+فيه ترابيزات في الجنينة ولا القعدة جوه بس؟,3,"{""ambiance"": ""neutral""}",new
